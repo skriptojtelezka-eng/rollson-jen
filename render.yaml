@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: rollson-jen
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: JENCA_API_KEY
+        sync: false
+      - key: SITE_USER
+        sync: false
+      - key: SITE_PASSWORD
+        sync: false

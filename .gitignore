@@ -1,0 +1,27 @@
+# secrets
+.env
+.env.*
+.ngrok-account
+.render-account
+secrets/
+
+# tunnel / tooling
+ngrok
+ngrok*
+tunnel-tools/
+
+# generated & local artifacts
+outputs/
+data/
+screens/
+*.log
+
+# backups & scratch
+public.bak-*/
+*.bak*
+design-skill/
+fonts-unused/
+vi/
+*.js.bak
+
+node_modules/

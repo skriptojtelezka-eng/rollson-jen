@@ -1,0 +1,13 @@
+{
+  "name": "rollson-jen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ROLLSON - JEN — web UI for flexible generation via the Jenca Studio API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
